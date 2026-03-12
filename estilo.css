@@ -1,0 +1,137 @@
+/*limpar formatação padrão dos navegadores*/
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+.body{
+        font-size: 1em;
+        font-family: "Trebuchet MS", Helvetica, sans-serif;
+        background: #000000;
+        }
+
+/*layout*/
+
+#cabeçalho{
+    background: #f7b600;
+    padding: 15px;
+    text-align: center;
+
+}
+#logo,#menu{
+    padding:10px;
+}
+
+#principal{
+    background:rgb(0, 0, 0);
+    width:920px;
+    margin:0 auto;
+    padding:15px;
+} 
+
+
+#postagem{
+    width: 660px;
+    float:left;
+}
+
+.postagem{
+    margin-bottom:15px;
+    padding: 15px;
+    background-color: #ffffff;
+}
+
+#postagem img{
+    max-width:100%;
+    width: 100%;
+    height:auto;
+    
+}
+
+
+/*esse valor lateral igual ao da postagem fica proximo ao valor principal= 840 */
+
+#lateral{
+    width: 240px;
+    float:right;
+    
+}
+
+.conteudo-lateral{
+    padding: 15px;
+    background-color: #ffffff;
+}
+
+.postagem-lateral {
+    font-size: 0.8em;
+    padding: 5px;
+    border-bottom: 1px dotted #ccc;
+}
+
+
+#rodape{
+    clear:both;
+    text-align:center;
+    padding:15px;
+    background:#f7b600;
+}
+
+
+
+/*formtacão do menu*/
+a{
+    text-decoration: none;
+}
+a:link,a:visited {
+    color:#f7b600;
+    padding:8PX 12PX;
+}
+a:hover{
+    color: #f7b600;
+    background:#000000 ;
+}
+#cabeçalho a:link, #cabeçalho a:visited {
+    color:#000000;
+    padding:8PX 12PX;
+}
+#cabeçalho a:hover{
+    color: #f7b600;
+    background:#fff ;
+    text-decoration: none;
+}
+
+/*formataçao geral*/
+ 
+h1{
+color:#000000;
+font-size:2.5em;
+
+}
+h2{
+    color:#f7b600;
+} 
+
+h3{
+    color:#000000;
+    background-color: #f7b600;
+}
+
+.branco{
+    color: rgb(255, 255, 255);
+}
+
+.data-postagem {
+    font-size: 0.8em;
+    border-bottom: 1px solid #f4f4f4;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    display: block;
+
+}
+
+
+    
+
+
+
+
